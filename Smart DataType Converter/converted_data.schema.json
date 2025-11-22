@@ -1,0 +1,12 @@
+{
+  "schema": {
+    "age": "int",
+    "id": "int",
+    "is_active": "bool",
+    "joined_on": "date",
+    "name": "string",
+    "salary": "float"
+  },
+  "rows": 5,
+  "csv": "converted_data.cleaned.csv"
+}

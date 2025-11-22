@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data files (optional - exclude large files)
+*.csv
+*.parquet
+*.json
+!*.schema.json
+
+# System
+.DS_Store
+Thumbs.db
